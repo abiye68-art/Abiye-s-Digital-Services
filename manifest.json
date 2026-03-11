@@ -1,0 +1,10 @@
+{
+  "name": "Abiye's Digital Services",
+  "short_name": "Abiye Digital",
+  "description": "Remote PC support, dashboards, documents, decks and content writing for UK businesses.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5fdf9",
+  "theme_color": "#008751",
+  "lang": "en-GB"
+}

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abiye's Digital Services — Remote PC support, business dashboards, documents, presentations and content writing for businesses across the UK." />
+  <meta name="keywords" content="remote PC support, business dashboards, SOP documents, presentation decks, content writing, UK, digital services" />
+  <meta name="author" content="Abiye Jack" />
+  <meta property="og:title" content="Abiye's Digital Services" />
+  <meta property="og:description" content="Tech support, business documents, dashboards, decks and content — all done for you." />
+  <meta property="og:type" content="website" />
+  <title>Abiye's Digital Services</title>
+  <meta name="copyright" content="© Abiye's Digital Services. All rights reserved." />
+  <meta name="owner" content="Abiye Jack" />
+  <meta name="robots" content="index, follow, noarchive" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════ -->
+  <header>
+    <div class="header-inner">
+      <div class="flag-stripe"></div>
+      <div class="header-center">
+        <div class="logo">Abiye's <span class="brand">Digital Services</span></div>
+        <nav class="nav-links">
+          <a href="#pc-support">PC Support</a>
+          <a href="#digital-services">Digital Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#booking" class="nav-cta">Book Now</a>
+        </nav>
+        <button class="burger" onclick="toggleNav()" aria-label="Menu">&#9776;</button>
+      </div>
+      <div class="flag-stripe"></div>
+    </div>
+    <!-- Mobile nav -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#pc-support"       onclick="closeNav()">PC Support</a>
+      <a href="#digital-services" onclick="closeNav()">Digital Services</a>
+      <a href="#pricing"          onclick="closeNav()">Pricing</a>
+      <a href="#booking"          onclick="closeNav()">Book Now</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <div class="flag-banner">
+    <div class="flag-left"></div>
+    <div class="flag-center">
+      <div class="tag">🇳🇬 UK-Based Digital Services</div>
+      <h1>Tech help &amp; business<br><em>support, done for you</em></h1>
+      <p class="hero-sub">From fixing your PC remotely to building dashboards, documents, decks and content — I handle the digital work so you can focus on running your business.</p>
+      <div class="hero-btns">
+        <a href="#booking" class="btn-primary">Book a session</a>
+        <a href="#digital-services" class="btn-secondary">See all services</a>
+      </div>
+    </div>
+    <div class="flag-right"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       TRUST BAR
+  ══════════════════════════════════════ -->
+  <div class="trust-bar">
+    <div class="trust-item"><span>⚡</span> Fast turnaround</div>
+    <div class="trust-item"><span>💬</span> Clear communication</div>
+    <div class="trust-item"><span>🔒</span> Your data stays private</div>
+    <div class="trust-item"><span>💷</span> Transparent pricing</div>
+    <div class="trust-item"><span>🇬🇧</span> UK-based service</div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PC SUPPORT SECTION
+  ══════════════════════════════════════ -->
+  <section class="section" id="pc-support">
+    <div class="section-label">Remote PC &amp; Laptop Support</div>
+    <h2 class="section-title">Your computer fixed<br>without leaving home</h2>
+    <p class="section-intro">I connect securely to your PC or laptop using TeamViewer and sort the problem while you watch. No call-out charge, no jargon — just a fast fix.</p>
+
+    <div class="chip-grid">
+      <div class="service-chip"><span>⚡</span> Windows Updates</div>
+      <div class="service-chip"><span>🛡️</span> Virus &amp; Malware Removal</div>
+      <div class="service-chip"><span>📦</span> Software Installations</div>
+      <div class="service-chip"><span>🐌</span> Slow PC Speedup</div>
+      <div class="service-chip"><span>🖨️</span> Printer Setup</div>
+      <div class="service-chip"><span>🔧</span> General Fixes</div>
+      <div class="service-chip"><span>🌐</span> Internet &amp; Wi-Fi Issues</div>
+      <div class="service-chip"><span>🔑</span> Password Recovery</div>
+    </div>
+
+    <div class="how-it-works">
+      <div class="section-label" style="margin-top:3rem;">How it works</div>
+      <div class="steps-grid">
+        <div class="step"><div class="step-num">1</div><h3>Submit your request</h3><p>Fill in the booking form below. Takes under 2 minutes.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>I get in touch</h3><p>I'll contact you within a few hours to arrange a time.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>Install TeamViewer</h3><p>I send you a simple link — free, takes 2 minutes to install.</p></div>
+        <div class="step"><div class="step-num">4</div><h3>Problem solved</h3><p>I connect securely, you watch, and I sort it. Job done.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       DIGITAL SERVICES SECTION
+  ══════════════════════════════════════ -->
+  <section class="section alt-bg" id="digital-services">
+    <div class="section-label">Digital Business Services</div>
+    <h2 class="section-title">Professional business work,<br>delivered to your inbox</h2>
+    <p class="section-intro">Whether you need a polished dashboard, a set of company documents, a sharp presentation or regular content — I produce high-quality deliverables quickly and affordably.</p>
+
+    <div class="ds-grid">
+
+      <!-- Dashboards -->
+      <div class="ds-card">
+        <div class="ds-icon">📊</div>
+        <div class="ds-body">
+          <h3>Business Dashboards &amp; Reports</h3>
+          <p>Turn your raw data into clear, visual dashboards and monthly business reports. Perfect for tracking sales, performance, finances and KPIs.</p>
+          <ul class="ds-features">
+            <li>Excel, Google Sheets or PDF format</li>
+            <li>Monthly reporting packages available</li>
+            <li>Custom to your business metrics</li>
+            <li>Charts, summaries &amp; commentary included</li>
+          </ul>
+          <div class="ds-price">From <strong>£150</strong> <span>/ dashboard</span></div>
+        </div>
+      </div>
+
+      <!-- Documents & SOPs -->
+      <div class="ds-card">
+        <div class="ds-icon">📄</div>
+        <div class="ds-body">
+          <h3>Documents &amp; SOPs</h3>
+          <p>Professional business documents written clearly and formatted properly. Staff handbooks, process guides, onboarding packs, policy templates and more.</p>
+          <ul class="ds-features">
+            <li>Word, PDF or Google Docs format</li>
+            <li>Branded to your business</li>
+            <li>Plain English — no unnecessary jargon</li>
+            <li>Delivered within 3–5 working days</li>
+          </ul>
+          <div class="ds-price">From <strong>£75</strong> <span>/ document</span></div>
+        </div>
+      </div>
+
+      <!-- Presentation Decks -->
+      <div class="ds-card">
+        <div class="ds-icon">🖥️</div>
+        <div class="ds-body">
+          <h3>Presentation Decks</h3>
+          <p>Sharp, professional slide decks for pitches, board meetings, team briefings or client proposals. You provide the rough notes — I turn them into something impressive.</p>
+          <ul class="ds-features">
+            <li>PowerPoint or Google Slides</li>
+            <li>Clean, professional design</li>
+            <li>Up to 20 slides per deck</li>
+            <li>One round of revisions included</li>
+          </ul>
+          <div class="ds-price">From <strong>£80</strong> <span>/ deck</span></div>
+        </div>
+      </div>
+
+      <!-- Content Writing -->
+      <div class="ds-card">
+        <div class="ds-icon">✍️</div>
+        <div class="ds-body">
+          <h3>Content Writing &amp; Copywriting</h3>
+          <p>Website copy, blog posts, LinkedIn articles, email newsletters, social media content and more. Consistent, well-written content that represents your business properly.</p>
+          <ul class="ds-features">
+            <li>SEO-friendly where needed</li>
+            <li>Written in your brand voice</li>
+            <li>Blog posts, web pages, emails &amp; social</li>
+            <li>Monthly content retainers available</li>
+          </ul>
+          <div class="ds-price">From <strong>£50</strong> <span>/ piece</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PRICING
+  ══════════════════════════════════════ -->
+  <section class="section" id="pricing">
+    <div class="section-label">Pricing</div>
+    <h2 class="section-title">Clear pricing, no surprises</h2>
+
+    <!-- PC Support pricing -->
+    <h3 class="pricing-subhead">💻 PC &amp; Laptop Support</h3>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-name">Quick Fix</div>
+        <div class="price-desc">Simple one-off issues resolved in a single short session.</div>
+        <div class="price-amount"><sup>£</sup>20 <small>/ session</small></div>
+        <ul class="price-features">
+          <li>Up to 30 minutes</li>
+          <li>Software installs &amp; updates</li>
+          <li>Password resets</li>
+          <li>Basic printer setup</li>
+        </ul>
+      </div>
+      <div class="price-card popular">
+        <div class="popular-badge">Most Popular</div>
+        <div class="price-name">Full Session</div>
+        <div class="price-desc">Bigger problems that need more time and thorough investigation.</div>
+        <div class="price-amount"><sup>£</sup>35 <small>/ session</small></div>
+        <ul class="price-features">
+          <li>Up to 1 hour</li>
+          <li>Virus &amp; malware removal</li>
+          <li>Slow PC diagnostics</li>
+          <li>Wi-Fi &amp; internet issues</li>
+          <li>Everything in Quick Fix</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <div class="price-name">Monthly Cover</div>
+        <div class="price-desc">Ongoing peace of mind — your go-to tech person every month.</div>
+        <div class="price-amount"><sup>£</sup>19 <small>/ month</small></div>
+        <ul class="price-features">
+          <li>2 sessions per month</li>
+          <li>Priority response</li>
+          <li>Email support in between</li>
+          <li>No surprise charges</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Digital Services pricing -->
+    <h3 class="pricing-subhead" style="margin-top:3rem;">📁 Digital Business Services</h3>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-name">Dashboards &amp; Reports</div>
+        <div class="price-desc">One-off builds or ongoing monthly reporting packages.</div>
+        <div class="price-amount"><sup>£</sup>150 <small>+ / project</small></div>
+        <ul class="price-features">
+          <li>One-off dashboard: £150–£400</li>
+          <li>Monthly report: from £75/mo</li>
+          <li>Full reporting retainer: £350/mo</li>
+          <li>Custom quote for complex projects</li>
+        </ul>
+      </div>
+      <div class="price-card popular">
+        <div class="popular-badge">Great Value</div>
+        <div class="price-name">Documents &amp; SOPs</div>
+        <div class="price-desc">Individual documents or a full document bundle for your business.</div>
+        <div class="price-amount"><sup>£</sup>75 <small>+ / doc</small></div>
+        <ul class="price-features">
+          <li>Single document: £75–£150</li>
+          <li>Document bundle (5+): from £300</li>
+          <li>Monthly doc retainer: £200/mo</li>
+          <li>Includes one round of revisions</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <div class="price-name">Decks &amp; Content</div>
+        <div class="price-desc">Presentations and written content for your business.</div>
+        <div class="price-amount"><sup>£</sup>80 <small>+ / piece</small></div>
+        <ul class="price-features">
+          <li>Presentation deck: £80–£250</li>
+          <li>Blog post / web copy: from £50</li>
+          <li>Email newsletter: from £40</li>
+          <li>Content retainer: from £300/mo</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="payment-note">
+      💳 <span><strong>Payment methods:</strong> PayPal, bank transfer (BACS), or Revolut. Payment details sent once we agree on the work. PC support payable on completion; digital projects require 50% upfront.</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       BOOKING FORM
+  ══════════════════════════════════════ -->
+  <div class="form-wrapper" id="booking">
+    <div class="form-card">
+      <div class="form-header">
+        <div class="section-label">Get in touch</div>
+        <h2>Tell me what you need</h2>
+        <p>Fill this in and I'll come back to you within a few hours. No commitment needed — just a conversation.</p>
+      </div>
+      <form id="support-form" onsubmit="handleSubmit(event)" novalidate>
+
+        <div class="form-row">
+          <div class="field">
+            <label>Your name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="e.g. Sarah Williams" required />
+          </div>
+          <div class="field">
+            <label>Phone number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 07700 900123" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Email address <span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+
+        <div class="field">
+          <label>Business or organisation name</label>
+          <input type="text" id="business" name="business" placeholder="e.g. Williams Plumbing Ltd (leave blank if personal)" />
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>What service do you need? <span class="req">*</span></label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <optgroup label="💻 PC &amp; Laptop Support">
+                <option>PC Support — Quick Fix (£20)</option>
+                <option>PC Support — Full Session (£35)</option>
+                <option>PC Support — Monthly Cover (£19/mo)</option>
+              </optgroup>
+              <optgroup label="📁 Digital Business Services">
+                <option>Business Dashboard / Report</option>
+                <option>Document or SOP</option>
+                <option>Presentation Deck</option>
+                <option>Content Writing / Copywriting</option>
+                <option>Multiple services — let's discuss</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="field">
+            <label>Rough budget (optional)</label>
+            <select id="budget" name="budget">
+              <option value="" selected>No preference / not sure</option>
+              <option>Under £100</option>
+              <option>£100 – £300</option>
+              <option>£300 – £600</option>
+              <option>£600 – £1,000</option>
+              <option>£1,000+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>How urgent is this? <span class="req">*</span></label>
+          <div class="urgency-row">
+            <div class="urgency-option">
+              <input type="radio" name="urgency" id="u1" value="Not urgent — within a week" required />
+              <label class="urgency-label" for="u1">
+                <span class="ico">🟢</span><span>Not urgent</span><span class="sub-hint">Within a week</span>
+              </label>
+            </div>
+            <div class="urgency-option">
+              <input type="radio" name="urgency" id="u2" value="Fairly urgent — within 2–3 days" />
+              <label class="urgency-label" for="u2">
+                <span class="ico">🟡</span><span>Fairly urgent</span><span class="sub-hint">2–3 days</span>
+              </label>
+            </div>
+            <div class="urgency-option">
+              <input type="radio" name="urgency" id="u3" value="Very urgent — ASAP" />
+              <label class="urgency-label" for="u3">
+                <span class="ico">🔴</span><span>Very urgent</span><span class="sub-hint">ASAP</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Tell me about what you need <span class="req">*</span></label>
+          <textarea id="issue" name="message" placeholder="e.g. I need a monthly sales report dashboard for my small retail business. I have the data in Excel already. / My laptop keeps crashing and I can't open my emails..." required></textarea>
+        </div>
+
+        <div class="field">
+          <label>Best time to contact you</label>
+          <select id="contact-time" name="contact_time">
+            <option value="" selected>No preference</option>
+            <option>Morning (9am–12pm)</option>
+            <option>Afternoon (12pm–5pm)</option>
+            <option>Evening (5pm–8pm)</option>
+            <option>Weekends only</option>
+          </select>
+        </div>
+
+        <hr class="divider" />
+        <button type="submit" class="submit-btn">📨 &nbsp;Send my request</button>
+        <div class="form-footer">🔒 &nbsp;Your details are kept private and never shared.</div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-stripe"></div>
+    <div class="footer-center">
+      <div class="footer-logo">Abiye's <span>Digital Services</span></div>
+      <div class="footer-links">
+        <a href="#pc-support">PC Support</a>
+        <a href="#digital-services">Digital Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book Now</a>
+      </div>
+      <div class="footer-copy">&copy; <span id="year"></span> Abiye's Digital Services. All rights reserved. &nbsp;·&nbsp; UK-based &nbsp;·&nbsp; abiyejackuk@yahoo.co.uk</div>
+      <div class="footer-legal">Unauthorised copying or reproduction of this website's content, design or structure is strictly prohibited.</div>
+    </div>
+    <div class="footer-stripe"></div>
+  </footer>
+
+  <!-- ══════════════════════════════════════
+       SUCCESS MODAL
+  ══════════════════════════════════════ -->
+  <div id="success">
+    <div class="success-card">
+      <div class="success-icon">🎉</div>
+      <h2>Request sent!</h2>
+      <p>Thanks, <strong id="success-name"></strong>! I've received your request and will be in touch within a few hours. Check your inbox for a confirmation.</p>
+      <button class="close-btn" onclick="document.getElementById('success').classList.remove('show')">All done!</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
